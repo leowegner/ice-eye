@@ -34,7 +34,7 @@ nav a:hover, .descarga:hover { color: var(--rojo); }
   display: grid;
   align-items: center;
   color: #fff;
-  background: linear-gradient(90deg, #0b1828dc 0%, #0c192a86 42%, #0c192a08 76%), #16283d url("assets/portada.jpg") center 48% / cover no-repeat;
+  background: linear-gradient(90deg, #0b1828dc 0%, #0c192a86 42%, #0c192a08 76%), #16283d url("assets/portada.jpg?v=2") center 48% / cover no-repeat;
 }
 .portada-contenido { padding-block: 4.6rem; }
 .rotulo { font-size: .875rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
@@ -90,13 +90,15 @@ footer { border-top: 1px solid var(--borde); }
   nav a { font-size: .875rem; }
   .nav-qr { padding: .28rem .55rem; }
   .portada {
-    min-height: 32rem;
-    align-items: end;
-    background-image: linear-gradient(0deg, #0b1828 9%, #0b1828ee 30%, #0b18284d 64%, #0b182800 86%), url("assets/portada-movil.jpg");
-    background-size: cover, auto 78%;
-    background-position: center, 53% top;
+    --alto-foto: 80vw;
+    min-height: 0;
+    padding-top: var(--alto-foto);
+    background-color: var(--noche);
+    background-image: linear-gradient(0deg, var(--noche), transparent 17%), url("assets/portada-movil.jpg?v=2");
+    background-size: 100% var(--alto-foto);
+    background-position: center top;
   }
-  .portada-contenido { padding-block: 3rem 2.4rem; }
+  .portada-contenido { padding-block: .8rem 2.4rem; }
   .prendas, .diario-interior { grid-template-columns: 1fr; }
   .prendas { gap: 1.65rem; }
 }
